@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VaneDesk GridScrub — Offline Excel &amp; CSV Cleaner</title>
+<meta name="description" content="Clean messy Excel and CSV files 100% offline: leading zeros, broken encoding, duplicates, spaces and dates. Compare two files by key column. Your spreadsheets never leave your PC.">
+<style>
+:root{--navy:#0d2c52;--navy2:#164a82;--teal:#0d9488;--teal-lt:#2dd4bf;--amber:#f5c542;--ink:#16283f;--muted:#52657c;--line:#dbe6f2;--bg:#f4f8fd}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:var(--teal)}header{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:56px 20px 64px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.brand{display:flex;align-items:center;gap:14px;font-weight:700;font-size:20px}
+.brand svg{flex:0 0 auto}
+h1{font-size:42px;line-height:1.15;margin:34px 0 14px;max-width:720px}
+.lede{font-size:19px;color:#cfe2f5;max-width:680px;margin:0 0 28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;text-decoration:none;margin:0 12px 12px 0}
+.btn-primary{background:var(--teal);color:#fff}.btn-primary:hover{background:#0b7c72}
+.btn-ghost{border:1.5px solid #7fa8cf;color:#fff}.btn-ghost:hover{border-color:#fff}
+.note{color:#9fc0e2;font-size:14px}
+section{padding:52px 0}
+h2{font-size:28px;margin:0 0 18px;color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff}
+.card h3{margin:0 0 8px;font-size:17px;color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.alt{background:var(--bg)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+th{background:var(--navy);color:#fff}tr:last-child td{border-bottom:none}
+.yes{color:var(--teal);font-weight:700}.no{color:#94a7bd}
+.privacy-strip{background:#ecfdf8;border:1px solid #b9ead9;border-radius:14px;padding:22px}
+footer{background:var(--navy);color:#cfe2f5;padding:34px 0;font-size:14px}
+footer a{color:#fff;margin-right:18px}
+@media(max-width:640px){h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <svg width="44" height="44" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="225" fill="#0a2242"/><rect x="190" y="220" width="645" height="615" rx="56" fill="#fff"/><rect x="190" y="220" width="645" height="154" fill="#0d9488"/><rect x="190" y="374" width="215" height="154" fill="#f5c542"/><rect x="620" y="682" width="215" height="153" fill="#0d9488"/><path d="M405 220v615M620 220v615M190 374h645M190 528h645M190 682h645" stroke="#cbdbec" stroke-width="10"/><path d="M672 762l43 43 73-68" fill="none" stroke="#fff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><path d="M865 72l24 82 82 24-82 24-24 82-24-82-82-24 82-24z" fill="#2dd4bf"/></svg>
+      <span>VaneDesk GridScrub</span>
+    </div>
+    <h1>Clean messy Excel &amp; CSV files — without uploading them anywhere.</h1>
+    <p class="lede">Fix leading zeros, broken encoding, duplicates, stray spaces and mixed-up dates, then compare two files by key column. Everything runs locally on your Windows PC.</p>
+    <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9P0Q7FGQN3PZ">Get it free on Microsoft Store</a>
+    <a class="btn btn-ghost" href="https://vanedesk.gumroad.com/l/ewyqlh">GridScrub Pro — $19 one-time</a>
+    <p class="note">Free export up to 500 rows. No account. No cloud. Your original file is never overwritten.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What it fixes</h2>
+    <div class="grid">
+      <div class="card"><h3>Leading zeros, preserved</h3><p>Phone numbers, ZIP codes, employee IDs and SKUs like 00101 or 0901234501 are exported as text, so Excel stops eating the zero.</p></div>
+      <div class="card"><h3>Broken encoding repaired</h3><p>CSV files that open as garbled text (mojibake) are detected and fixed — UTF-8/BOM, UTF-16 and Windows-1252 — with a notice and an undo.</p></div>
+      <div class="card"><h3>Duplicates &amp; empty rows</h3><p>The scan report counts exact duplicates and blank rows first. They are removed only if you tick the fix.</p></div>
+      <div class="card"><h3>Dates you can trust</h3><p>Mixed formats standardized to YYYY-MM-DD. Ambiguous dates like 03/04/2023 follow your DD/MM or MM/DD choice and are flagged.</p></div>
+      <div class="card"><h3>Names &amp; emails tidied</h3><p>Extra spaces trimmed, name casing fixed (McDonald stays McDonald), emails lowercased, duplicate emails flagged — never silently merged.</p></div>
+      <div class="card"><h3>Compare two files</h3><p>Match rows by ID, SKU or email and see added, removed and changed cells. Formatting-only differences don't count as changes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>See every change before you export</h2>
+    <p style="color:var(--muted);max-width:720px">GridScrub scans first and reports every problem it finds. Then the Before/After preview highlights each changed cell with its old value underneath — even when only spaces were removed. Export always creates a brand-new file; your original stays exactly as it was.</p>
+    <div class="privacy-strip">
+      <strong>Your file never leaves this computer.</strong>
+      <span style="color:var(--muted)">No upload, no account, no telemetry. The only network request GridScrub can make is verifying a Pro license key with Gumroad when you click Activate — it sends the key only, never spreadsheet contents. Read the <a href="privacy.html">privacy policy</a>.</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Free vs Pro</h2>
+    <table>
+      <tr><th></th><th>Free</th><th>Pro — $19 one-time via Gumroad</th></tr>
+      <tr><td>Scan, report &amp; preview, any file size</td><td class="yes">Included</td><td class="yes">Included</td></tr>
+      <tr><td>Clean &amp; export (.xlsx, CSV, clipboard)</td><td>Up to 500 rows</td><td class="yes">Unlimited rows</td></tr>
+      <tr><td>Compare two files (added / removed / changed summary)</td><td class="yes">Included</td><td class="yes">Included</td></tr>
+      <tr><td>Color-highlighted Excel diff report</td><td class="no">—</td><td class="yes">Included</td></tr>
+      <tr><td>Subscription</td><td>None</td><td>None — one payment</td></tr>
+    </table>
+    <p style="color:var(--muted)">Pro is sold and delivered by Gumroad, not through Microsoft. Activating a key needs internet once; after that, cleaning and comparing work fully offline. See <a href="support.html">support &amp; FAQ</a>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="privacy.html">Privacy policy</a>
+    <a href="support.html">Support</a>
+    <a href="mailto:duongthanhhien9187@gmail.com">duongthanhhien9187@gmail.com</a>
+    <p>© VaneDesk. GridScrub is not affiliated with Microsoft, Excel, or Gumroad. Excel is a trademark of Microsoft.</p>
+  </div>
+</footer>
+</body>
+</html>
